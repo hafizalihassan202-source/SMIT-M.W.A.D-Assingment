@@ -1,0 +1,55 @@
+/* Page */
+/* body {
+  margin: 0 25px 20px;
+  font-family: Garamond, "EB Garamond", "Times New Roman", serif;
+} */
+
+/* h1, h2, h3 {
+  font-size: 16px;
+}
+
+h3 {
+  margin-bottom: 4px;
+} */
+
+/* Every row places its boxes side by side */
+.row {
+  display: flex;
+  height: 38px;
+}
+
+/* Sizes */
+.grow {
+  flex: 1;            /* take the remaining space */
+}
+
+.box {
+  width: 50px;
+}
+
+.small {
+  width: 25px;
+  height: 25px;
+}
+
+.line {
+  width: 13px;        /* thin lines in Row 9 */
+}
+
+/* Row 5: put the small square in the middle */
+.center {
+  justify-content: center;
+  align-items: center;
+}
+
+/* Row 7: stack three stripes on top of each other */
+.stripes {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Colors */
+.red    { background-color: #ea3323; }
+.blue   { background-color: #0023f5; }
+.green  { background-color: #377e22; }
+.orange { background-color: #f2a93b; }
